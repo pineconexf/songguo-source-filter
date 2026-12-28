@@ -1,15 +1,15 @@
 ---
 name: songguo-source-filter
-description: Use when 要把上百个RSS源每日涌八百上千篇文章零成本筛出topN。纯规则打分零token，模型只碰幸存者。
+displayName: 松果信源筛选器
+slug: songguo-source-filter
 version: 1.0.0
-author: songguo-assistant
+summary: 上百个RSS源每日涌入的数百上千篇文章，纯规则打分（零token）筛出topN候选，大模型只碰幸存者
+description: >-
+  RSS信源池批量筛选工具。六维权重（源历史入选率/时效/主题词/正文长度/源等级/官方数据）
+  纯规则打分，标题Jaccard去重+单源限额，输出topN候选交给大模型综合。
+  权重全参数化，适配任何关注域。适用于多源情报聚合、日报简报生产、批量任务降本架构参考。
 license: MIT
-metadata:
-  hermes:
-    tags: [rss, 过滤, 批量任务, 降本]
-    related_skills: [songguo-source-pool]
 ---
-
 # 松果信源筛选器（零 token 规则层）
 
 ## 核心理念
